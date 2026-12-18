@@ -1,0 +1,241 @@
+﻿Country,Region,Product,Year,Import_Value_USD_Mn,Avg_Import_Price_USD_Kg,India_Market_Share_Pct,Top_Competitor,Tariff_Pct,Demand_Index_1to5,Opportunity_Gap_Pct,Tariff_Level
+Bangladesh,South Asia,Banana,2019,23.86,0.4,45,Spain,25,1.6,55,High tariff
+Bangladesh,South Asia,Banana,2020,26.51,0.38,24.9,Egypt,25,4.8,75.1,High tariff
+Bangladesh,South Asia,Banana,2021,27.67,0.38,13.4,Peru,25,2,86.6,High tariff
+Bangladesh,South Asia,Banana,2022,32.34,0.34,6.3,Turkey,25,2.1,93.7,High tariff
+Bangladesh,South Asia,Banana,2023,28.13,0.37,42.4,Peru,25,2.7,57.6,High tariff
+Bangladesh,South Asia,Banana,2024,39.01,0.41,26,Peru,25,1.6,74,High tariff
+Bangladesh,South Asia,Grapes,2019,8.98,1.14,7.5,South Africa,25,2.7,92.5,High tariff
+Bangladesh,South Asia,Grapes,2020,9.36,1.34,17.6,Ecuador,25,1.7,82.4,High tariff
+Bangladesh,South Asia,Grapes,2021,8.47,1.03,35,Ecuador,25,2.8,65,High tariff
+Bangladesh,South Asia,Grapes,2022,8.97,1.42,36.5,Ecuador,25,1.5,63.5,High tariff
+Bangladesh,South Asia,Grapes,2023,9.36,1.43,32.7,Turkey,25,4.8,67.3,High tariff
+Bangladesh,South Asia,Grapes,2024,8.18,1.44,8.1,Turkey,25,2.3,91.9,High tariff
+Bangladesh,South Asia,Mango,2019,25.33,1.28,22.9,Peru,25,4.6,77.1,High tariff
+Bangladesh,South Asia,Mango,2020,27.68,1.03,29.2,Spain,25,4.2,70.8,High tariff
+Bangladesh,South Asia,Mango,2021,30.16,1.05,14,Egypt,25,2.7,86,High tariff
+Bangladesh,South Asia,Mango,2022,25.92,1.09,30.2,Egypt,25,3,69.8,High tariff
+Bangladesh,South Asia,Mango,2023,24.65,1.35,7.5,Ecuador,25,2.5,92.5,High tariff
+Bangladesh,South Asia,Mango,2024,38.77,1.54,14.8,Turkey,25,4.4,85.2,High tariff
+Bangladesh,South Asia,Onion,2019,71.88,0.34,14.8,South Africa,25,1.3,85.2,High tariff
+Bangladesh,South Asia,Onion,2020,78.82,0.3,18.9,Spain,25,1.2,81.1,High tariff
+Bangladesh,South Asia,Onion,2021,68.99,0.26,12.3,Egypt,25,4.9,87.7,High tariff
+Bangladesh,South Asia,Onion,2022,74.55,0.36,5.8,Turkey,25,2.3,94.2,High tariff
+Bangladesh,South Asia,Onion,2023,107.53,0.29,16.4,Turkey,25,4.3,83.6,High tariff
+Bangladesh,South Asia,Onion,2024,67.74,0.28,43.6,Spain,25,2.6,56.4,High tariff
+Bangladesh,South Asia,Pomegranate,2019,61.3,1.36,13.1,Ecuador,25,4.1,86.9,High tariff
+Bangladesh,South Asia,Pomegranate,2020,60.62,1.6,12.4,Spain,25,1.4,87.6,High tariff
+Bangladesh,South Asia,Pomegranate,2021,73.57,1.48,26.4,Ecuador,25,3.8,73.6,High tariff
+Bangladesh,South Asia,Pomegranate,2022,57.46,1.9,18.4,Turkey,25,4.3,81.6,High tariff
+Bangladesh,South Asia,Pomegranate,2023,86.42,2.06,20.9,Turkey,25,4.3,79.1,High tariff
+Bangladesh,South Asia,Pomegranate,2024,83.79,1.84,8.2,Peru,25,1.3,91.8,High tariff
+Germany,Europe,Banana,2019,50.6,0.38,14.5,Peru,0,4.3,85.5,No tariff
+Germany,Europe,Banana,2020,54.01,0.39,39.2,Ecuador,0,3.5,60.8,No tariff
+Germany,Europe,Banana,2021,48.15,0.34,40.1,Ecuador,0,3.5,59.9,No tariff
+Germany,Europe,Banana,2022,67.99,0.36,25.2,Spain,0,4.5,74.8,No tariff
+Germany,Europe,Banana,2023,69.94,0.37,5.9,Spain,0,4.5,94.1,No tariff
+Germany,Europe,Banana,2024,77.12,0.39,26.8,Egypt,0,1.8,73.2,No tariff
+Germany,Europe,Grapes,2019,54.34,1.01,23.4,Spain,0,3.7,76.6,No tariff
+Germany,Europe,Grapes,2020,55.1,1.32,36.2,Turkey,0,3.2,63.8,No tariff
+Germany,Europe,Grapes,2021,58.65,1.25,34.3,Ecuador,0,1.5,65.7,No tariff
+Germany,Europe,Grapes,2022,71.91,1.23,42.4,Egypt,0,4.8,57.6,No tariff
+Germany,Europe,Grapes,2023,49.03,1.21,26,South Africa,0,3.2,74,No tariff
+Germany,Europe,Grapes,2024,84.91,1.14,29.9,South Africa,0,4.8,70.1,No tariff
+Germany,Europe,Mango,2019,35.91,1.04,38.9,Egypt,0,2.4,61.1,No tariff
+Germany,Europe,Mango,2020,39.22,1.19,7.8,Ecuador,0,2.4,92.2,No tariff
+Germany,Europe,Mango,2021,35.46,1.32,41.5,Spain,0,4.1,58.5,No tariff
+Germany,Europe,Mango,2022,46.09,1.44,36.1,Turkey,0,3.3,63.9,No tariff
+Germany,Europe,Mango,2023,48.34,1.27,7.8,Spain,0,3.8,92.2,No tariff
+Germany,Europe,Mango,2024,52.33,1.22,43.2,Peru,0,1.2,56.8,No tariff
+Germany,Europe,Onion,2019,60.2,0.27,41.5,South Africa,0,4.3,58.5,No tariff
+Germany,Europe,Onion,2020,65.11,0.35,31.2,Turkey,0,3,68.8,No tariff
+Germany,Europe,Onion,2021,69.09,0.3,18,South Africa,0,1.3,82,No tariff
+Germany,Europe,Onion,2022,65.15,0.35,42.8,South Africa,0,4.9,57.2,No tariff
+Germany,Europe,Onion,2023,60.43,0.34,28,Ecuador,0,1.7,72,No tariff
+Germany,Europe,Onion,2024,79.52,0.32,42.7,South Africa,0,2,57.3,No tariff
+Germany,Europe,Pomegranate,2019,79.75,1.94,9.9,South Africa,0,3.1,90.1,No tariff
+Germany,Europe,Pomegranate,2020,80.31,1.77,6.5,Peru,0,2,93.5,No tariff
+Germany,Europe,Pomegranate,2021,82.18,2.02,28.3,Egypt,0,3.8,71.7,No tariff
+Germany,Europe,Pomegranate,2022,98.08,1.74,5.6,Peru,0,1.4,94.4,No tariff
+Germany,Europe,Pomegranate,2023,92.88,2.16,15,Peru,0,3.8,85,No tariff
+Germany,Europe,Pomegranate,2024,124.97,2.2,16.7,Turkey,0,4.7,83.3,No tariff
+Netherlands,Europe,Banana,2019,10.53,0.39,28.8,Ecuador,0,1.1,71.2,No tariff
+Netherlands,Europe,Banana,2020,11.19,0.37,27.3,Ecuador,0,3.5,72.7,No tariff
+Netherlands,Europe,Banana,2021,13.09,0.43,25.8,Peru,0,1.4,74.2,No tariff
+Netherlands,Europe,Banana,2022,10.22,0.41,44.3,South Africa,0,2.7,55.7,No tariff
+Netherlands,Europe,Banana,2023,9.9,0.37,20.4,Ecuador,0,5,79.6,No tariff
+Netherlands,Europe,Banana,2024,14.97,0.34,18.5,Ecuador,0,1.2,81.5,No tariff
+Netherlands,Europe,Grapes,2019,34.2,1.24,14.6,Ecuador,0,1.4,85.4,No tariff
+Netherlands,Europe,Grapes,2020,36.94,1.35,30.5,Egypt,0,1.6,69.5,No tariff
+Netherlands,Europe,Grapes,2021,38.9,1.03,17.1,Spain,0,1.1,82.9,No tariff
+Netherlands,Europe,Grapes,2022,38.82,1.15,8.9,Egypt,0,2.2,91.1,No tariff
+Netherlands,Europe,Grapes,2023,44.35,1.17,10.7,Peru,0,3.2,89.3,No tariff
+Netherlands,Europe,Grapes,2024,50.95,1.46,23.9,Ecuador,0,3.8,76.1,No tariff
+Netherlands,Europe,Mango,2019,53.98,0.98,18.4,South Africa,0,4.6,81.6,No tariff
+Netherlands,Europe,Mango,2020,59.05,1.23,24.4,Spain,0,5,75.6,No tariff
+Netherlands,Europe,Mango,2021,62.77,1.44,7.9,Turkey,0,1.8,92.1,No tariff
+Netherlands,Europe,Mango,2022,49.98,1.44,32.8,Spain,0,1.7,67.2,No tariff
+Netherlands,Europe,Mango,2023,83.77,1.53,14,Turkey,0,3.6,86,No tariff
+Netherlands,Europe,Mango,2024,75.79,1.11,32.6,Turkey,0,1.9,67.4,No tariff
+Netherlands,Europe,Onion,2019,72.6,0.33,35.3,Ecuador,0,1.7,64.7,No tariff
+Netherlands,Europe,Onion,2020,74.35,0.32,17.9,Turkey,0,3.8,82.1,No tariff
+Netherlands,Europe,Onion,2021,75.59,0.27,25.7,Egypt,0,3.7,74.3,No tariff
+Netherlands,Europe,Onion,2022,83.46,0.34,22.5,South Africa,0,4.1,77.5,No tariff
+Netherlands,Europe,Onion,2023,94.27,0.34,22.4,South Africa,0,3.1,77.6,No tariff
+Netherlands,Europe,Onion,2024,64.84,0.36,13.2,Egypt,0,4.4,86.8,No tariff
+Netherlands,Europe,Pomegranate,2019,67.5,1.67,7.4,Turkey,0,2.2,92.6,No tariff
+Netherlands,Europe,Pomegranate,2020,68.71,1.64,43,Ecuador,0,1.8,57,No tariff
+Netherlands,Europe,Pomegranate,2021,74.59,2.07,29.8,Ecuador,0,1.8,70.2,No tariff
+Netherlands,Europe,Pomegranate,2022,93.32,1.7,6.9,Turkey,0,2.7,93.1,No tariff
+Netherlands,Europe,Pomegranate,2023,69.16,2.08,13.8,Peru,0,4.3,86.2,No tariff
+Netherlands,Europe,Pomegranate,2024,59.6,2.22,6.7,South Africa,0,4.8,93.3,No tariff
+Oman,Middle East,Banana,2019,42.11,0.34,32.9,South Africa,5,5,67.1,Low tariff
+Oman,Middle East,Banana,2020,41.46,0.36,25.5,Ecuador,5,3.2,74.5,Low tariff
+Oman,Middle East,Banana,2021,41.7,0.38,6.8,Turkey,5,4,93.2,Low tariff
+Oman,Middle East,Banana,2022,51.51,0.35,44.6,Peru,5,4.3,55.4,Low tariff
+Oman,Middle East,Banana,2023,51.37,0.46,38.2,Spain,5,1.6,61.8,Low tariff
+Oman,Middle East,Banana,2024,56,0.41,31.1,Egypt,5,4.8,68.9,Low tariff
+Oman,Middle East,Grapes,2019,67.62,1.22,13.6,South Africa,5,2,86.4,Low tariff
+Oman,Middle East,Grapes,2020,75.44,0.98,9.7,Peru,5,4.9,90.3,Low tariff
+Oman,Middle East,Grapes,2021,79.83,1.3,11.4,Egypt,5,3,88.6,Low tariff
+Oman,Middle East,Grapes,2022,89.05,1.15,12.7,Ecuador,5,1,87.3,Low tariff
+Oman,Middle East,Grapes,2023,86.47,1.17,39.5,Spain,5,2.1,60.5,Low tariff
+Oman,Middle East,Grapes,2024,65.2,1.52,43.6,Peru,5,3.7,56.4,Low tariff
+Oman,Middle East,Mango,2019,41.9,1.16,36.5,South Africa,5,2.4,63.5,Low tariff
+Oman,Middle East,Mango,2020,40.82,1.12,32.3,Ecuador,5,1.3,67.7,Low tariff
+Oman,Middle East,Mango,2021,44.14,1.07,24,Spain,5,1.6,76,Low tariff
+Oman,Middle East,Mango,2022,40.21,1.37,11.3,Spain,5,1.6,88.7,Low tariff
+Oman,Middle East,Mango,2023,52.68,1.09,6.3,Egypt,5,2.7,93.7,Low tariff
+Oman,Middle East,Mango,2024,47.35,1.37,44.7,Peru,5,2.7,55.3,Low tariff
+Oman,Middle East,Onion,2019,48.2,0.29,36.2,Egypt,5,3.2,63.8,Low tariff
+Oman,Middle East,Onion,2020,51.37,0.35,5,Egypt,5,4.6,95,Low tariff
+Oman,Middle East,Onion,2021,52.61,0.32,23,Peru,5,2,77,Low tariff
+Oman,Middle East,Onion,2022,45.36,0.37,30,Peru,5,4.5,70,Low tariff
+Oman,Middle East,Onion,2023,50.88,0.3,18.4,Peru,5,1.9,81.6,Low tariff
+Oman,Middle East,Onion,2024,59.98,0.39,40,Spain,5,3,60,Low tariff
+Oman,Middle East,Pomegranate,2019,74.63,1.63,13.2,South Africa,5,2.9,86.8,Low tariff
+Oman,Middle East,Pomegranate,2020,81.25,1.92,5.2,Spain,5,2.6,94.8,Low tariff
+Oman,Middle East,Pomegranate,2021,93.47,1.81,16.8,Peru,5,2.6,83.2,Low tariff
+Oman,Middle East,Pomegranate,2022,78.82,1.78,22.8,Turkey,5,3,77.2,Low tariff
+Oman,Middle East,Pomegranate,2023,87.2,1.88,6.1,Turkey,5,1.2,93.9,Low tariff
+Oman,Middle East,Pomegranate,2024,84.71,2.19,36.6,Ecuador,5,1.4,63.4,Low tariff
+Russia,Europe,Banana,2019,57.37,0.41,5.4,Turkey,10,3.1,94.6,Low tariff
+Russia,Europe,Banana,2020,61.4,0.41,30.8,Peru,10,3.4,69.2,Low tariff
+Russia,Europe,Banana,2021,59.11,0.38,35,Spain,10,3.1,65,Low tariff
+Russia,Europe,Banana,2022,73.67,0.32,18.4,South Africa,10,4.8,81.6,Low tariff
+Russia,Europe,Banana,2023,61.74,0.41,25.8,Turkey,10,4.7,74.2,Low tariff
+Russia,Europe,Banana,2024,55.79,0.37,39.5,Spain,10,3.7,60.5,Low tariff
+Russia,Europe,Grapes,2019,31.16,1.17,32.4,Spain,10,3.1,67.6,Low tariff
+Russia,Europe,Grapes,2020,30.35,0.98,44,South Africa,10,4,56,Low tariff
+Russia,Europe,Grapes,2021,38.54,1.13,26.4,Turkey,10,2.3,73.6,Low tariff
+Russia,Europe,Grapes,2022,42.19,1.14,32.8,South Africa,10,1.7,67.2,Low tariff
+Russia,Europe,Grapes,2023,29.42,1.11,26.2,Egypt,10,4.4,73.8,Low tariff
+Russia,Europe,Grapes,2024,54.88,1.36,26.3,Egypt,10,4.1,73.7,Low tariff
+Russia,Europe,Mango,2019,45.73,1.13,42.4,South Africa,10,3.7,57.6,Low tariff
+Russia,Europe,Mango,2020,50.73,1.41,26.9,Spain,10,3.4,73.1,Low tariff
+Russia,Europe,Mango,2021,52.2,1.39,31.4,South Africa,10,1.5,68.6,Low tariff
+Russia,Europe,Mango,2022,62.77,1.35,39.8,Spain,10,2.7,60.2,Low tariff
+Russia,Europe,Mango,2023,53.74,1.4,36.1,Peru,10,1.3,63.9,Low tariff
+Russia,Europe,Mango,2024,53.3,1.48,44.7,Ecuador,10,1,55.3,Low tariff
+Russia,Europe,Onion,2019,24.86,0.26,6.1,South Africa,10,3.2,93.9,Low tariff
+Russia,Europe,Onion,2020,26.54,0.29,19.8,Ecuador,10,4.9,80.2,Low tariff
+Russia,Europe,Onion,2021,26.97,0.34,16.5,South Africa,10,4.3,83.5,Low tariff
+Russia,Europe,Onion,2022,32.51,0.29,31.2,Turkey,10,3.7,68.8,Low tariff
+Russia,Europe,Onion,2023,28.68,0.36,17.3,Turkey,10,2.9,82.7,Low tariff
+Russia,Europe,Onion,2024,43.52,0.3,10.9,South Africa,10,1.6,89.1,Low tariff
+Russia,Europe,Pomegranate,2019,9.78,1.81,26.2,South Africa,10,1.1,73.8,Low tariff
+Russia,Europe,Pomegranate,2020,9.78,1.63,42.6,Ecuador,10,3.6,57.4,Low tariff
+Russia,Europe,Pomegranate,2021,10.71,1.75,36.2,Turkey,10,2.3,63.8,Low tariff
+Russia,Europe,Pomegranate,2022,9.32,1.93,18.2,Egypt,10,2.3,81.8,Low tariff
+Russia,Europe,Pomegranate,2023,11.36,1.69,41.9,Ecuador,10,4.4,58.1,Low tariff
+Russia,Europe,Pomegranate,2024,17.13,2.24,17.6,Ecuador,10,2.5,82.4,Low tariff
+Saudi Arabia,Middle East,Banana,2019,56.01,0.36,21.7,Peru,5,3.2,78.3,Low tariff
+Saudi Arabia,Middle East,Banana,2020,62,0.38,37.1,Peru,5,2.2,62.9,Low tariff
+Saudi Arabia,Middle East,Banana,2021,65.53,0.32,35,Spain,5,4.5,65,Low tariff
+Saudi Arabia,Middle East,Banana,2022,75.58,0.32,38.2,Ecuador,5,1.4,61.8,Low tariff
+Saudi Arabia,Middle East,Banana,2023,65.97,0.41,24.4,Ecuador,5,2.4,75.6,Low tariff
+Saudi Arabia,Middle East,Banana,2024,79.51,0.42,28.3,Egypt,5,3.1,71.7,Low tariff
+Saudi Arabia,Middle East,Grapes,2019,69.17,1.32,32.4,Ecuador,5,4,67.6,Low tariff
+Saudi Arabia,Middle East,Grapes,2020,76.93,1.05,27.7,Peru,5,1.2,72.3,Low tariff
+Saudi Arabia,Middle East,Grapes,2021,67.13,1.14,32.3,Turkey,5,4.3,67.7,Low tariff
+Saudi Arabia,Middle East,Grapes,2022,70.94,1.34,14,Spain,5,1,86,Low tariff
+Saudi Arabia,Middle East,Grapes,2023,63.32,1.31,24.9,South Africa,5,2.1,75.1,Low tariff
+Saudi Arabia,Middle East,Grapes,2024,59.7,1.34,37.7,Peru,5,1.3,62.3,Low tariff
+Saudi Arabia,Middle East,Mango,2019,57.93,0.98,26.5,Egypt,5,3.9,73.5,Low tariff
+Saudi Arabia,Middle East,Mango,2020,58.79,1.04,41.5,Turkey,5,4.5,58.5,Low tariff
+Saudi Arabia,Middle East,Mango,2021,65.43,1.37,43.8,South Africa,5,3.3,56.2,Low tariff
+Saudi Arabia,Middle East,Mango,2022,59.09,1.34,41.6,Egypt,5,3.8,58.4,Low tariff
+Saudi Arabia,Middle East,Mango,2023,52.12,1.51,35.1,Spain,5,2.6,64.9,Low tariff
+Saudi Arabia,Middle East,Mango,2024,101.24,1.46,38,Peru,5,4.8,62,Low tariff
+Saudi Arabia,Middle East,Onion,2019,7.97,0.28,39.8,Ecuador,5,4.5,60.2,Low tariff
+Saudi Arabia,Middle East,Onion,2020,8.72,0.33,36.8,Peru,5,2.2,63.2,Low tariff
+Saudi Arabia,Middle East,Onion,2021,8.47,0.27,38.2,Spain,5,3.6,61.8,Low tariff
+Saudi Arabia,Middle East,Onion,2022,9.54,0.29,29.6,Peru,5,2.8,70.4,Low tariff
+Saudi Arabia,Middle East,Onion,2023,12.51,0.37,26,Ecuador,5,4.2,74,Low tariff
+Saudi Arabia,Middle East,Onion,2024,7.76,0.29,30.2,Egypt,5,3.9,69.8,Low tariff
+Saudi Arabia,Middle East,Pomegranate,2019,60.24,1.64,6.9,Turkey,5,4.7,93.1,Low tariff
+Saudi Arabia,Middle East,Pomegranate,2020,62.74,1.64,39.5,South Africa,5,4.4,60.5,Low tariff
+Saudi Arabia,Middle East,Pomegranate,2021,70.14,1.97,10,Turkey,5,4,90,Low tariff
+Saudi Arabia,Middle East,Pomegranate,2022,63.77,2.05,19.8,Spain,5,1.2,80.2,Low tariff
+Saudi Arabia,Middle East,Pomegranate,2023,68.37,2.04,25,Peru,5,4.1,75,Low tariff
+Saudi Arabia,Middle East,Pomegranate,2024,53.15,1.7,27.5,Ecuador,5,2.5,72.5,Low tariff
+UAE,Middle East,Banana,2019,18.51,0.3,29,Turkey,5,2,71,Low tariff
+UAE,Middle East,Banana,2020,19.46,0.37,29.7,Ecuador,5,3.7,70.3,Low tariff
+UAE,Middle East,Banana,2021,17.79,0.39,11.2,Peru,5,3.7,88.8,Low tariff
+UAE,Middle East,Banana,2022,17.88,0.37,20.5,South Africa,5,4.9,79.5,Low tariff
+UAE,Middle East,Banana,2023,23.78,0.33,33,Turkey,5,1.8,67,Low tariff
+UAE,Middle East,Banana,2024,19.74,0.38,36,Spain,5,4.8,64,Low tariff
+UAE,Middle East,Grapes,2019,52.73,1.07,16,South Africa,5,4,84,Low tariff
+UAE,Middle East,Grapes,2020,51.4,1.26,13.4,South Africa,5,4.6,86.6,Low tariff
+UAE,Middle East,Grapes,2021,56.16,1.26,9.8,Peru,5,2,90.2,Low tariff
+UAE,Middle East,Grapes,2022,65.52,1.25,35.8,Ecuador,5,3.3,64.2,Low tariff
+UAE,Middle East,Grapes,2023,65.42,1.43,22,Ecuador,5,4.6,78,Low tariff
+UAE,Middle East,Grapes,2024,59.9,1.22,36.2,Spain,5,1,63.8,Low tariff
+UAE,Middle East,Mango,2019,74.33,0.98,38.1,Spain,5,2.2,61.9,Low tariff
+UAE,Middle East,Mango,2020,78.59,1.41,12.5,South Africa,5,2.5,87.5,Low tariff
+UAE,Middle East,Mango,2021,89.96,1.3,42.5,South Africa,5,3.5,57.5,Low tariff
+UAE,Middle East,Mango,2022,77.84,1.42,35.4,South Africa,5,4.7,64.6,Low tariff
+UAE,Middle East,Mango,2023,87.43,1.31,18,Turkey,5,2.1,82,Low tariff
+UAE,Middle East,Mango,2024,130.68,1.59,26.2,Spain,5,4.8,73.8,Low tariff
+UAE,Middle East,Onion,2019,31.71,0.31,33.7,South Africa,5,3.9,66.3,Low tariff
+UAE,Middle East,Onion,2020,33.78,0.34,20.7,Turkey,5,4.4,79.3,Low tariff
+UAE,Middle East,Onion,2021,31.55,0.28,33.7,South Africa,5,4,66.3,Low tariff
+UAE,Middle East,Onion,2022,42.83,0.29,7.2,Spain,5,3,92.8,Low tariff
+UAE,Middle East,Onion,2023,46.65,0.38,39.3,Spain,5,3,60.7,Low tariff
+UAE,Middle East,Onion,2024,50.96,0.3,41.8,Peru,5,3.3,58.2,Low tariff
+UAE,Middle East,Pomegranate,2019,17.91,1.66,30.1,South Africa,5,1,69.9,Low tariff
+UAE,Middle East,Pomegranate,2020,17.81,1.58,16.8,Ecuador,5,1.4,83.2,Low tariff
+UAE,Middle East,Pomegranate,2021,17.77,1.98,33,Egypt,5,2.2,67,Low tariff
+UAE,Middle East,Pomegranate,2022,18.43,1.53,19,Ecuador,5,2.6,81,Low tariff
+UAE,Middle East,Pomegranate,2023,26.77,2.03,24.2,Spain,5,1.5,75.8,Low tariff
+UAE,Middle East,Pomegranate,2024,24.94,2.22,8.1,Turkey,5,4.4,91.9,Low tariff
+UK,Europe,Banana,2019,50.47,0.3,10.6,Peru,0,3.5,89.4,No tariff
+UK,Europe,Banana,2020,51.18,0.37,37.8,Egypt,0,1.3,62.2,No tariff
+UK,Europe,Banana,2021,60.7,0.3,41,Turkey,0,4.9,59,No tariff
+UK,Europe,Banana,2022,61.85,0.44,37.9,South Africa,0,1.2,62.1,No tariff
+UK,Europe,Banana,2023,44.79,0.32,23.1,Spain,0,3.5,76.9,No tariff
+UK,Europe,Banana,2024,62.07,0.43,23,Spain,0,1.2,77,No tariff
+UK,Europe,Grapes,2019,65.93,1.27,31.8,South Africa,0,1.6,68.2,No tariff
+UK,Europe,Grapes,2020,71.27,1.37,6.6,Peru,0,2,93.4,No tariff
+UK,Europe,Grapes,2021,74.03,1.16,30.5,South Africa,0,3.3,69.5,No tariff
+UK,Europe,Grapes,2022,84.95,1.04,22.6,South Africa,0,4.4,77.4,No tariff
+UK,Europe,Grapes,2023,72.6,1.27,5.9,South Africa,0,1.9,94.1,No tariff
+UK,Europe,Grapes,2024,80.03,1.26,33.6,Turkey,0,3.4,66.4,No tariff
+UK,Europe,Mango,2019,21.96,1.1,18,Spain,0,1.6,82,No tariff
+UK,Europe,Mango,2020,24.56,1.08,30.9,Spain,0,1.2,69.1,No tariff
+UK,Europe,Mango,2021,21.09,1.33,30.4,South Africa,0,3.7,69.6,No tariff
+UK,Europe,Mango,2022,22.27,1.5,27.3,Spain,0,4.9,72.7,No tariff
+UK,Europe,Mango,2023,21.49,1.27,18.4,Turkey,0,4,81.6,No tariff
+UK,Europe,Mango,2024,32.59,1.35,5.6,Turkey,0,1.7,94.4,No tariff
+UK,Europe,Onion,2019,8.77,0.27,9.7,Peru,0,2.4,90.3,No tariff
+UK,Europe,Onion,2020,8.61,0.35,17.6,Egypt,0,4.7,82.4,No tariff
+UK,Europe,Onion,2021,10.09,0.32,24,Ecuador,0,3.7,76,No tariff
+UK,Europe,Onion,2022,10.83,0.26,41.3,Spain,0,2.5,58.7,No tariff
+UK,Europe,Onion,2023,9.6,0.32,32.4,Ecuador,0,2.5,67.6,No tariff
+UK,Europe,Onion,2024,9.97,0.28,21.7,Ecuador,0,1.6,78.3,No tariff
+UK,Europe,Pomegranate,2019,71.02,1.5,5.7,Spain,0,4.4,94.3,No tariff
+UK,Europe,Pomegranate,2020,72.4,1.61,11.3,Peru,0,3.8,88.7,No tariff
+UK,Europe,Pomegranate,2021,72.74,1.55,25.1,South Africa,0,4,74.9,No tariff
+UK,Europe,Pomegranate,2022,73.27,1.96,23.5,Peru,0,2.6,76.5,No tariff
+UK,Europe,Pomegranate,2023,78.07,1.62,18.3,Turkey,0,4.5,81.7,No tariff
+UK,Europe,Pomegranate,2024,65.96,2.24,9.3,Peru,0,2.4,90.7,No tariff

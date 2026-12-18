@@ -4,7 +4,6 @@ Helps an Indian fruit exporter decide **which countries to target next**. It com
 
 **Live dashboard:** https://bhagyashri-pawar0029.github.io/export-market-research-dashboard/
 
-![Dashboard overview](screenshots/01-overview.png)
 
 ## Questions it answers
 - Which countries import the most, and how fast is demand growing?
@@ -17,7 +16,6 @@ Helps an Indian fruit exporter decide **which countries to target next**. It com
 - **DAX:** Import Value, CAGR, India Share %, Avg Tariff %, Demand Index, Market Score, Market Tier.
 - **Visuals:** KPI cards, import demand by country, trend by region, growth vs share bubble chart, ranking table.
 
-![Power Query steps](screenshots/02-power-query-steps.png)
 
 ## Market score (out of 100)
 | Factor | Points | Rule |

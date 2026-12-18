@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Export Market Research Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+:root{--bg:#f1f4f2;--card:#fff;--ink:#12261d;--mut:#5d6f66;--line:#d9e1dc;--green:#1d6b4a;--mango:#e08a00;--plum:#a23b72;--sky:#2f7fb5}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1a15;--card:#15251d;--ink:#e8f1ec;--mut:#98ada3;--line:#27402f;--green:#4fc08d;--mango:#f2a93b;--plum:#d96aa0;--sky:#6bb4e6}}
+:root[data-theme=dark]{--bg:#0e1a15;--card:#15251d;--ink:#e8f1ec;--mut:#98ada3;--line:#27402f;--green:#4fc08d;--mango:#f2a93b;--plum:#d96aa0;--sky:#6bb4e6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 14px/1.45 Manrope,system-ui,Arial,sans-serif}
+.wrap{max-width:1400px;margin:0 auto;padding:18px}
+header{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:flex-end;margin-bottom:14px}
+h1{margin:0;font-size:26px;font-weight:800;letter-spacing:-.4px}
+.sub{color:var(--mut);margin-top:2px}
+.status{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:var(--mut);font-size:12px}
+.pulse{width:9px;height:9px;border-radius:50%;background:var(--green);animation:p 1.8s infinite}
+.pulse.off{background:var(--plum);animation:none}
+@keyframes p{50%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.pulse{animation:none}}
+button,select{font:500 13px Manrope,system-ui,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 11px}
+button{cursor:pointer}button:hover,select:hover{border-color:var(--green)}
+button:focus-visible,select:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;margin-bottom:14px}
+.filters label{display:block;font-size:12px;color:var(--mut);margin-bottom:3px}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:12px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi.hi{background:var(--green);border-color:var(--green);color:#fff}.kpi.hi .l,.kpi.hi .s{color:#d7efe3}
+.l{color:var(--mut);font-size:12px}.v{font-size:24px;font-weight:800;margin:2px 0}.s{color:var(--mut);font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;min-width:0}
+.w2{grid-column:span 2}.w3{grid-column:1/-1}
+h2{margin:0 0 2px;font-size:15px;font-weight:700}
+.hint{color:var(--mut);font-size:12px;margin-bottom:8px}
+.ch{position:relative;height:260px}
+.tw{overflow:auto;max-height:380px}
+table{width:100%;border-collapse:collapse;font-size:13px;white-space:nowrap}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line)}
+th{color:var(--mut);font-weight:500;font-size:12px;position:sticky;top:0;background:var(--card)}
+.tag{padding:2px 9px;border-radius:99px;font-size:12px;font-weight:700}
+.tag.t{background:color-mix(in srgb,var(--green) 18%,transparent);color:var(--green)}
+.tag.w{background:color-mix(in srgb,var(--mango) 20%,transparent);color:var(--mango)}
+.tag.l{background:color-mix(in srgb,var(--plum) 16%,transparent);color:var(--plum)}
+footer{color:var(--mut);font-size:12px;margin-top:14px}
+#err{display:none;background:color-mix(in srgb,var(--plum) 14%,var(--card));border:1px solid var(--plum);border-radius:10px;padding:12px;margin-bottom:12px}
+@media(max-width:1000px){.kpis{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr 1fr}.w2{grid-column:span 2}}
+@media(max-width:650px){.kpis{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.w2{grid-column:span 1}h1{font-size:21px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div><h1>Export Market Research Dashboard</h1><div class="sub" id="sub">Reading data&hellip;</div></div>
+  <div class="status">
+    <span class="pulse" id="pulse"></span><span id="stat">Loading data&hellip;</span>
+    <button id="refresh" type="button">Refresh now</button>
+    <button id="upbtn" type="button">Load CSV</button><input id="file" type="file" accept=".csv" hidden>
+    <button id="theme" type="button">Light / Dark</button>
+  </div>
+</header>
+<div id="err"></div>
+<div class="filters">
+  <div><label for="fP">Product</label><select id="fP"></select></div>
+  <div><label for="fR">Region</label><select id="fR"></select></div>
+  <button id="reset" type="button">Reset filters</button>
+</div>
+<section class="kpis" aria-label="Key figures">
+  <div class="kpi hi"><div class="l">Best market to target</div><div class="v" id="k1">-</div><div class="s" id="s1"></div></div>
+  <div class="kpi"><div class="l" id="l2">Import demand</div><div class="v" id="k2">-</div><div class="s">US$ million</div></div>
+  <div class="kpi"><div class="l">Market growth (CAGR)</div><div class="v" id="k3">-</div><div class="s" id="s3"></div></div>
+  <div class="kpi"><div class="l">India&rsquo;s market share</div><div class="v" id="k4">-</div><div class="s">average across markets</div></div>
+  <div class="kpi"><div class="l">Average tariff</div><div class="v" id="k5">-</div><div class="s">on Indian exports</div></div>
+</section>
+<section class="grid">
+  <div class="card"><h2>Import demand by country</h2><div class="hint" id="h1">US$ million, latest year</div><div class="ch"><canvas id="c1"></canvas></div></div>
+  <div class="card w2"><h2>Import demand over time</h2><div class="hint">US$ million, one line per region</div><div class="ch"><canvas id="c2"></canvas></div></div>
+  <div class="card w2"><h2>Growth vs India&rsquo;s share</h2><div class="hint">Bubble size = import demand. Top-left = growing fast, India still small</div><div class="ch"><canvas id="c3"></canvas></div></div>
+  <div class="card"><h2>Main competitor</h2><div class="hint">Market-product pairs, latest year</div><div class="ch"><canvas id="c4"></canvas></div></div>
+  <div class="card w3"><h2>Market ranking</h2><div class="hint">Score out of 100: growth 30, size 25, demand 20, low tariff 15, room for India 10. 75+ Target, 60-75 Watch</div>
+    <div class="tw"><table><thead><tr><th>#</th><th>Country</th><th>Region</th><th>Imports (US$ Mn)</th><th>Growth</th><th>India share</th><th>Tariff</th><th>Demand (1-5)</th><th>Score</th><th>Verdict</th></tr></thead><tbody id="tb"></tbody></table></div></div>
+</section>
+<footer>Data file: data/market_research.csv. Growth (CAGR) compares the first and last year in the file. The page re-reads the file every 60 seconds.</footer>
+</div>
+<script>
+const CSV='data/market_research.csv',EVERY=60000;
+const NUM=['Year','Import_Value_USD_Mn','Import_Qty_Tonnes','Avg_Import_Price_USD_Kg','India_Market_Share_Pct','Tariff_Pct','Demand_Index_1to5'];
+const $=id=>document.getElementById(id);
+let rows=[],ch={},timer,Y0=0,Y1=0;
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const sum=(a,f)=>a.reduce((s,r)=>s+f(r),0),avg=(a,f)=>a.length?sum(a,f)/a.length:0;
+const usd=v=>Math.round(v).toLocaleString('en-IN');
+const pc=(v,d=1)=>isFinite(v)?(v*100).toFixed(d)+'%':'-';
+function parseCSV(t){
+  const out=[];let r=[],f='',q=false;
+  for(let i=0;i<t.length;i++){const c=t[i];
+    if(q){if(c==='"'&&t[i+1]==='"'){f+='"';i++}else if(c==='"')q=false;else f+=c}
+    else if(c==='"')q=true;else if(c===','){r.push(f);f=''}
+    else if(c==='\n'||c==='\r'){if(c==='\r'&&t[i+1]==='\n')i++;r.push(f);f='';if(r.length>1||r[0]!=='')out.push(r);r=[]}
+    else f+=c}
+  if(f!==''||r.length){r.push(f);out.push(r)}
+  const h=out.shift().map(s=>s.trim().replace(/^(sum|average|count|min|max|first|last) of /i,''));
+  return out.map(a=>{const o={};h.forEach((k,i)=>o[k]=(a[i]||'').trim());
+    NUM.forEach(k=>o[k]=parseFloat(String(o[k]).replace(/,/g,''))||0);o.ok=!!(o.Country&&o.Year);return o}).filter(o=>o.ok)
+}
+function markets(f){
+  const m=group(f,'Country',a=>a);if(!m.length)return[];
+  const n=Math.max(1,Y1-Y0);
+  const L=m.map(([c,a])=>{const v1=sum(a.filter(r=>r.Year===Y1),r=>r.Import_Value_USD_Mn),v0=sum(a.filter(r=>r.Year===Y0),r=>r.Import_Value_USD_Mn);
+    return{c,region:a[0].Region,v1,cagr:v0>0&&v1>0?Math.pow(v1/v0,1/n)-1:0,share:avg(a,r=>r.India_Market_Share_Pct),tariff:avg(a,r=>r.Tariff_Pct),demand:avg(a,r=>r.Demand_Index_1to5)}});
+  const mx=Math.max(...L.map(x=>x.v1))||1;
+  L.forEach(x=>{const g=Math.min(Math.max(x.cagr,0)/.08,1),s=x.v1/mx,d=x.demand/5,t=1-Math.min(x.tariff/25,1),o=1-x.share/100;
+    x.score=100*(.3*g+.25*s+.2*d+.15*t+.1*o);x.tier=x.score>=75?'Target':x.score>=60?'Watch':'Low priority'});
+  return L.sort((a,b)=>b.score-a.score)
+}
+function group(a,key,fn){const m={};a.forEach(r=>{(m[r[key]]=m[r[key]]||[]).push(r)});return Object.entries(m).map(([k,v])=>[k,fn(v)])}
+function setStatus(ok,m){$('pulse').className='pulse'+(ok?'':' off');$('stat').textContent=m}
+function showErr(m){const e=$('err');e.style.display=m?'block':'none';e.innerHTML=m||''}
+async function load(){
+  try{const r=await fetch(CSV+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(r.status);
+    ingest(await r.text());setStatus(true,'Live \u00B7 updated '+new Date().toLocaleTimeString('en-IN'))}
+  catch(e){setStatus(false,'Offline');if(!rows.length)showErr('<b>Could not load data/market_research.csv.</b> Check that the file is inside a <code>data</code> folder in your repo, or press <b>Load CSV</b> and choose the file from your computer.')}
+}
+function ingest(t){
+  rows=parseCSV(t);showErr('');
+  const need=['Country','Region','Product','Year','Import_Value_USD_Mn','India_Market_Share_Pct','Tariff_Pct','Demand_Index_1to5'];
+  const have=rows.length?Object.keys(rows[0]):[],miss=need.filter(k=>!have.includes(k));
+  if(miss.length)showErr('<b>These columns were not found in the CSV:</b> '+miss.join(', ')+'.');
+  const ys=rows.map(r=>r.Year);Y0=Math.min(...ys);Y1=Math.max(...ys);
+  const nc=new Set(rows.map(r=>r.Country)).size,np=new Set(rows.map(r=>r.Product)).size;
+  $('sub').textContent=nc+(nc===1?' country':' countries')+' \u00B7 '+np+(np===1?' product':' products')+' \u00B7 '+Y0+' to '+Y1+' \u00B7 built by Bhagyashri Satish Pawar';
+  [['fP','Product'],['fR','Region']].forEach(([id,k])=>{const s=$(id),cur=s.value||'All',v=[...new Set(rows.map(r=>r[k]))].sort();
+    s.innerHTML='<option>All</option>'+v.map(x=>`<option>${x}</option>`).join('');s.value=v.includes(cur)?cur:'All'});
+  render()}
+function filtered(){const p=$('fP').value,g=$('fR').value;return rows.filter(r=>(p==='All'||r.Product===p)&&(g==='All'||r.Region===g))}
+function render(){
+  const f=filtered(),L=markets(f);if(!L.length)return;
+  const v1=sum(L,x=>x.v1),v0=sum(f.filter(r=>r.Year===Y0),r=>r.Import_Value_USD_Mn),n=Math.max(1,Y1-Y0);
+  $('k1').textContent=L[0].c;$('s1').textContent='score '+L[0].score.toFixed(0)+' out of 100';
+  $('l2').textContent='Import demand '+Y1;$('k2').textContent=usd(v1);
+  const cg=v0>0?Math.pow(v1/v0,1/n)-1:NaN;$('k3').textContent=pc(cg);$('s3').textContent='per year, '+Y0+' to '+Y1;
+  $('k4').textContent=(avg(L,x=>x.share)).toFixed(1)+'%';$('k5').textContent=avg(L,x=>x.tariff).toFixed(1)+'%';
+  $('h1').textContent='US$ million, '+Y1;
+  draw(f,L);
+  const tg=x=>x.tier==='Target'?'t':x.tier==='Watch'?'w':'l';
+  $('tb').innerHTML=L.map((x,i)=>`<tr><td>${i+1}</td><td>${x.c}</td><td>${x.region}</td><td>${usd(x.v1)}</td><td>${pc(x.cagr)}</td><td>${x.share.toFixed(1)}%</td><td>${x.tariff.toFixed(0)}%</td><td>${x.demand.toFixed(1)}</td><td><b>${x.score.toFixed(0)}</b></td><td><span class="tag ${tg(x)}">${x.tier}</span></td></tr>`).join('')}
+function make(id,cfg){if(ch[id])ch[id].destroy();ch[id]=new Chart($(id),cfg)}
+function draw(f,L){
+  const G=css('--green'),M=css('--mango'),P=css('--plum'),S=css('--sky'),line=css('--line');
+  Chart.defaults.font.family='Manrope,system-ui,sans-serif';Chart.defaults.color=css('--mut');
+  const base={responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}}};
+  const byV=[...L].sort((a,b)=>b.v1-a.v1);
+  make('c1',{type:'bar',data:{labels:byV.map(x=>x.c),datasets:[{data:byV.map(x=>+x.v1.toFixed(1)),backgroundColor:G,borderRadius:4}]},
+    options:{...base,indexAxis:'y',scales:{x:{grid:{color:line}},y:{grid:{display:false}}}}});
+  const ys=[...new Set(f.map(r=>r.Year))].sort(),rg=[...new Set(f.map(r=>r.Region))].sort(),cols=[G,M,S,P];
+  make('c2',{type:'line',data:{labels:ys,datasets:rg.map((g,i)=>({label:g,borderColor:cols[i%4],backgroundColor:cols[i%4],tension:.3,pointRadius:3,
+    data:ys.map(y=>+sum(f.filter(r=>r.Region===g&&r.Year===y),r=>r.Import_Value_USD_Mn).toFixed(1))}))},
+    options:{...base,plugins:{legend:{display:true,labels:{boxWidth:12}}},scales:{x:{grid:{display:false}},y:{grid:{color:line}}}}});
+  const mx=Math.max(...L.map(x=>x.v1))||1,tiers=[['Target',G],['Watch',M],['Low priority',P]];
+  make('c3',{type:'bubble',data:{datasets:tiers.map(([t,c])=>({label:t,backgroundColor:c+'bb',borderColor:c,
+    data:L.filter(x=>x.tier===t).map(x=>({x:+(x.cagr*100).toFixed(2),y:+x.share.toFixed(1),r:6+16*x.v1/mx,name:x.c,v:x.v1}))}))},
+    options:{...base,plugins:{legend:{display:true,labels:{boxWidth:12}},tooltip:{callbacks:{label:c=>`${c.raw.name}: growth ${c.raw.x}%, India share ${c.raw.y}%, imports ${usd(c.raw.v)}`}}},
+      scales:{x:{title:{display:true,text:'Market growth per year (%)'},grid:{color:line}},y:{title:{display:true,text:"India's share (%)"},grid:{color:line}}}}});
+  const cp=group(f.filter(r=>r.Year===Y1&&r.Top_Competitor),'Top_Competitor',a=>a.length).sort((a,b)=>b[1]-a[1]);
+  make('c4',{type:'bar',data:{labels:cp.map(x=>x[0]),datasets:[{data:cp.map(x=>x[1]),backgroundColor:P,borderRadius:4}]},
+    options:{...base,indexAxis:'y',scales:{x:{grid:{color:line},ticks:{precision:0}},y:{grid:{display:false}}}}});
+}
+['fP','fR'].forEach(id=>$(id).addEventListener('change',render));
+$('reset').onclick=()=>{['fP','fR'].forEach(id=>$(id).value='All');render()};
+$('refresh').onclick=load;$('upbtn').onclick=()=>$('file').click();
+$('file').onchange=e=>{const f=e.target.files[0];if(!f)return;const rd=new FileReader();
+  rd.onload=()=>{clearInterval(timer);ingest(rd.result);setStatus(true,'Showing file: '+f.name)};rd.readAsText(f)};
+$('theme').onclick=()=>{const d=document.documentElement,dark=css('--bg')==='#0e1a15';d.setAttribute('data-theme',dark?'light':'dark');if(rows.length)render()};
+load();timer=setInterval(load,EVERY);
+</script>
+</body>
+</html>
